@@ -52,7 +52,7 @@ export default function Page() {
 
   useEffect(() => {
     const fetchUrl = async () => {
-      const s3Url = await ObjectsAPIClient.getUrl("demo_video");
+      const s3Url = `${process.env.NEXT_PUBLIC_SUPABASE_URL}storage/v1/object/public/assets/Doro%20-%20Brave%202025-08-27%2016.39.48.mp4`; /*await ObjectsAPIClient.getUrl("demo_video");*/
       setUrl(s3Url);
     };
 
